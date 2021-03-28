@@ -13,3 +13,8 @@ I kept adding to the game such crazy things as single color sprites, then multi 
 I branched out into other games including a worm game (with animated chicken chasing worm animation), Tron light cycle, Space Invaders, Rally Dot, DotZerk and a few others.  9 games in total.  All on a screen with less pixels than most icons on a desktop.
 
 I gave my little creations vision, radar, memory, etc.  Everything they would need to combat each other in a virtual world.  I had one map that was 64 screens in size.  Multiple car characters would drive around the map looking for each other.  The display was a window into the action and would scroll around the screen 
+
+This became a passion project to see how much complexity I could write into a video game, using my own code and my own ideas.  Creating sprites, animations, fonts, timing modules etc. are all based on my own ideas.  This project is about having fun and expanding on ideas, not about how to write perfect code.
+
+# Conversions to other displays
+Pimoroni saw my work and sent me a 16x16 Unicorn and said "show us what you can do".  I converted the games to run on the new display and greatly expanded the capabilities of two of the games.  Dot Invaders could now shoot a proper sized armada (sometimes the armada is in the shape of the current time).  Outbreak could also generate larger maps based on the current time.  More area to work with meant more ideas to explore.
